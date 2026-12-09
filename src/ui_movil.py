@@ -1543,7 +1543,7 @@ def _armar_informe(lote: Dict, d: Dict) -> str:
         from anthropic import Anthropic
         cli = Anthropic(api_key=key, timeout=90.0)
         err = None
-        for modelo in ("claude-sonnet-5-5", "claude-sonnet-4-5"):
+        for modelo in ("claude-sonnet-5-5",):
             try:
                 r = cli.messages.create(model=modelo, max_tokens=2500, system=hi.SISTEMA_INFORME,
                                         messages=[{"role": "user", "content": contenido}])
@@ -1778,7 +1778,7 @@ def _pedir_analisis_ia(lote: Dict, d: Dict) -> str:
         from anthropic import Anthropic
         cli = Anthropic(api_key=key, timeout=60.0)
         ultimo_error = None
-        for modelo in ("claude-sonnet-5-5", "claude-sonnet-4-5"):
+        for modelo in ("claude-sonnet-5-5",):
             try:
                 r = cli.messages.create(
                     model=modelo, max_tokens=900, system=sistema,

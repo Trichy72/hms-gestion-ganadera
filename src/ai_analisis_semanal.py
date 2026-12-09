@@ -785,7 +785,7 @@ def generar_analisis_llm(
     lotes: Optional[List[Dict]] = None,
     impacto_productivo_txt: Optional[str] = None,
     api_key: Optional[str] = None,
-    model: str = "claude-sonnet-4-5",
+    model: str = "claude-sonnet-5-5",
     timeout_seg: int = 25,
 ) -> Optional[str]:
     """Genera el análisis técnico personalizado para el email semanal.
@@ -927,7 +927,7 @@ def generar_analisis_update_llm(
     lotes: Optional[List[Dict]] = None,
     impacto_productivo_txt: Optional[str] = None,
     api_key: Optional[str] = None,
-    model: str = "claude-sonnet-4-5",
+    model: str = "claude-sonnet-5-5",
     timeout_seg: int = 25,
 ) -> Optional[str]:
     """Genera el análisis para el email update del miércoles.
@@ -1255,7 +1255,7 @@ def generar_analisis_diario_llm(
     impacto_productivo_txt: Optional[str] = None,
     lecturas_previas: Optional[List[str]] = None,
     api_key: Optional[str] = None,
-    model: str = "claude-sonnet-4-5",
+    model: str = "claude-sonnet-5-5",
     timeout_seg: int = 25,
 ) -> Optional[str]:
     """Genera el análisis técnico del email diario.
@@ -1977,7 +1977,7 @@ def generar_acciones_llm(
     dias_hasta_evento: int = 0,
     impacto_productivo_txt: Optional[str] = None,
     api_key: Optional[str] = None,
-    model: str = "claude-sonnet-4-5",
+    model: str = "claude-sonnet-5-5",
     timeout_seg: int = 90,  # max_tokens=2500 puede tardar 30-60s
 ) -> Optional[Dict]:
     """Genera las acciones operativas/nutricionales personalizadas al

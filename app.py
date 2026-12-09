@@ -14558,12 +14558,12 @@ if _PANTALLAS_VIEJAS:
     # Sugerencias de inicio rápido (basadas en datos del lote si existen)
     has_lot_data = bool(st.session_state.get("vid_n"))
 
-    # Modelos disponibles. Sonnet 4.5 para razonamiento profundo
+    # Modelos disponibles. Sonnet 5.5 para razonamiento profundo
     # (formular dietas, análisis NRC). Haiku 4.5 para tareas simples
     # y consultas rápidas (3x más rápido, ~5x más barato).
     _MODELOS_IA = {
-        "🦅 Sonnet 4.5 (potente, lento)":
-            "claude-sonnet-4-5-20250929",
+        "🦅 Sonnet 5.5 (potente, lento)":
+            "claude-sonnet-5-5",
         "⚡ Haiku 4.5 (rápido y barato)":
             "claude-haiku-4-5-20251001",
     }
@@ -14575,7 +14575,7 @@ if _PANTALLAS_VIEJAS:
             index=0,
             key="chat_modelo_sel",
             help=(
-                "Sonnet 4.5: para formular dietas, análisis técnico "
+                "Sonnet 5.5: para formular dietas, análisis técnico "
                 "completo, planes de adaptación. Más lento, ~5x más "
                 "caro.\n\n"
                 "Haiku 4.5: para correcciones puntuales, conversiones, "

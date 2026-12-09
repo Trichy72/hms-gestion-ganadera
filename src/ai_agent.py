@@ -2698,7 +2698,7 @@ def chat_streaming(
     ingredientes_session: Optional[List[Dict]] = None,
     pdf_attachments: Optional[List[Dict]] = None,
     api_key: Optional[str] = None,
-    model: str = "claude-sonnet-4-5-20250929",
+    model: str = "claude-sonnet-5-5",
     max_tokens: int = 4096,
 ) -> Generator[str, None, None]:
     """
@@ -2890,7 +2890,7 @@ def chat_non_streaming(
     messages: List[Dict[str, str]],
     contexto_lote: str = "",
     api_key: Optional[str] = None,
-    model: str = "claude-sonnet-4-5-20250929",
+    model: str = "claude-sonnet-5-5",
     max_tokens: int = 4096,
 ) -> str:
     """Versión sin streaming, devuelve la respuesta completa."""
